@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afghan Girls Education Options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Carlito:wght@400;700&family=Huninn&family=Noto+Serif+TC:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm, careful donor's comparison on a grave subject
+   IDEA a field dossier sorted by one question: where does the money physically end up
+   PICTURE header washed in a blue-to-yellow gradient; three zones holding each organisation
+   COLOUR white ground, lapis blue leads, pomegranate red marks risk, pale lapis support
+   TYPE Caveat handwriting titles + Calibri (Carlito fallback); 華康少女 / Huninn rounded for 繁中
+   LAYOUT header: title + cover drawing beneath at full width; zones in three columns; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1426);--ink:light-dark(#121a2e,#e8ecf6);--soft:light-dark(#4a5470,#a9b3cc);--lapis:light-dark(#2343a6,#7d9bff);--lapisbg:light-dark(#eaf0ff,#16224a);--pome:light-dark(#b0233a,#ff7d8f);--pomebg:light-dark(#fdeef0,#3a1620);--line:light-dark(#d9deea,#2a3555);--card:light-dark(#ffffff,#121b33);--ok:light-dark(#1f6b4f,#7fd6b0)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Calibri,Carlito,"Huninn",system-ui,sans-serif;overflow-x:clip}
+html[data-lang=zh] body{font-family:"DFShaoNvW5-B5","華康少女文字W5","DFPShaoNvW5","Huninn","Noto Serif TC",Calibri,Carlito,sans-serif;line-height:1.8}
+a{color:var(--lapis)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-family:Caveat,"Segoe Script",cursive;font-size:clamp(40px,5.6vw,64px);line-height:1.02;font-weight:700;margin:0 0 14px;text-wrap:balance;max-width:22ch}
+html[data-lang=zh] h1{font-family:"DFShaoNvW5-B5","華康少女文字W5","Huninn",sans-serif;font-size:clamp(30px,4.2vw,46px);line-height:1.3;font-weight:400;max-width:18em}
+h2,h3{font-weight:700}
+html[data-lang=zh] h2,html[data-lang=zh] h3{font-weight:400}
+h2{font-size:clamp(24px,2.8vw,32px);line-height:1.15;font-weight:800;margin:0 0 10px;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:0;font-weight:800}
+p{margin:0 0 12px;max-width:70ch}
+.lede{font-size:17px;color:var(--soft)}
+.lang{position:fixed;top:12px;right:max(16px,2vw);z-index:10;display:flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px;box-shadow:0 2px 10px rgba(10,20,50,.18)}
+.lang button{font:inherit;font-size:14px;font-weight:700;min-height:38px;min-width:56px;padding:4px 14px;border:0;border-radius:999px;background:transparent;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--lapis);color:#fff}
+.lang button:focus-visible{outline:3px solid var(--pome);outline-offset:1px}
+.top{background:linear-gradient(115deg,#173a9e 0%,#2c5ad0 38%,#7fa6e8 62%,#f3cf5a 86%,#f7b733 100%);color:#fff;padding-block:clamp(48px,7vw,104px)}
+.top .wrap>*{max-width:min(100%,640px)}
+.top h1,.top .lede{text-shadow:0 1px 12px rgba(10,25,80,.35)}
+.top .lede{color:#f2f5ff}
+.top h1{padding-right:120px}
+.facts-band{background:#1a3487;color:#fff}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:12px 28px}
+.facts div{border-top:1px solid rgba(255,255,255,.35);padding-top:8px;font-size:14px;color:#dfe6ff}
+.facts b{display:block;font-size:clamp(24px,3vw,30px);color:#fff;line-height:1.15;white-space:nowrap}
+.zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.zone{padding:18px 16px 20px;display:flex;flex-direction:column;gap:10px}
+.zone+.zone{border-left:1px solid var(--line)}
+.z-out{background:var(--lapisbg)}
+.z-covert{background:color-mix(in srgb,var(--pomebg) 55%,var(--bg))}
+.z-open{background:var(--pomebg)}
+.zone h3{font-size:18px}
+.zone .zq{font-size:14px;color:var(--soft);margin:0}
+.meter{display:flex;gap:4px;align-items:center;font-size:13px;color:var(--soft)}
+.meter i{width:22px;height:8px;border-radius:4px;background:var(--line)}
+.meter i.on{background:var(--pome)}
+.chip{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;transition:transform .15s}
+.chip:hover,.chip:focus-visible{border-color:var(--lapis);transform:translateY(-1px);outline:none}
+.chip strong{display:block;font-size:16px;line-height:1.3}
+.chip span{font-size:13px;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 9px;background:var(--lapisbg);color:var(--lapis);white-space:nowrap}
+.tag.v{background:color-mix(in srgb,var(--ok) 16%,var(--bg));color:var(--ok)}
+.tag.r{background:var(--pomebg);color:var(--pome)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.filters button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--lapis);border-color:var(--lapis);color:#fff}
+.filters button:focus-visible{outline:3px solid var(--pome);outline-offset:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card[hidden]{display:none}
+.card .kind{font-size:14px;color:var(--soft);margin:2px 0 0}
+.card dl{margin:0;display:grid;gap:8px}
+.card dt{font-weight:700;font-size:14px;color:var(--lapis)}
+.card dd{margin:0;font-size:15px}
+.card ul{margin:0;padding-left:18px;font-size:15px}
+.card .warn{font-size:14px;background:var(--pomebg);border-radius:8px;padding:8px 10px;margin:0}
+.card .go{margin-top:auto;font-weight:700;font-size:15px}
+.empty{color:var(--soft);display:none}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:640px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;background:var(--lapisbg);color:var(--ink)}
+tr:last-child td{border-bottom:0}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.pick{border-left:4px solid var(--lapis);padding:4px 0 4px 14px}
+.pick b{display:block;font-size:17px}
+.check{counter-reset:c;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 28px}
+.check li{position:relative;padding-left:34px}
+.check li::before{counter-increment:c;content:counter(c);position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;background:var(--lapis);color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center}
+.alt{background:var(--lapisbg)}
+.src{font-size:14px;columns:2 320px;column-gap:32px;padding-left:18px}
+.src li{margin-bottom:6px;break-inside:avoid}
+.note{font-size:13.5px;color:var(--soft)}
+@media(max-width:820px){.zones{grid-template-columns:minmax(0,1fr)}.zone+.zone{border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:600px){.top{background:linear-gradient(170deg,#173a9e 0%,#2c5ad0 50%,#8fb0ea 74%,#f3cf5a 100%);padding-bottom:96px}.top h1{padding-right:0;padding-top:40px}table{font-size:13px;min-width:0}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 8px}.stack td::before{content:attr(data-l);display:block;font-weight:700;font-size:12.5px;color:var(--lapis)}}
+@media(prefers-reduced-motion:reduce){.chip{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="lang" role="group" aria-label="Language">
+  <button type="button" id="l-en" data-l="en" aria-pressed="true">ENG</button>
+  <button type="button" id="l-zh" data-l="zh" aria-pressed="false">繁中</button>
+</div>
+
+<header class="band top">
+  <div class="wrap">
+    <h1 data-t="h1"></h1>
+    <p class="lede" data-t="lede"></p>
+  </div>
+</header>
+
+<section class="band facts-band" aria-label="Context">
+  <div class="wrap facts">
+    <div data-t="f1"></div>
+    <div data-t="f2"></div>
+    <div data-t="f3"></div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="map-h">
+  <div class="wrap">
+    <h2 id="map-h" data-t="mapH"></h2>
+    <p class="lede" data-t="mapP"></p>
+    <div class="zones" id="zones"></div>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="org-h">
+  <div class="wrap">
+    <h2 id="org-h" data-t="orgH"></h2>
+    <p data-t="orgP"></p>
+    <div class="filters" role="group" aria-label="Filter">
+      <button type="button" id="f-all" data-f="all" aria-pressed="true" data-t="fAll"></button>
+      <button type="button" id="f-vol" data-f="vol" aria-pressed="false" data-t="fVol"></button>
+      <button type="button" id="f-out" data-f="out" aria-pressed="false" data-t="fOut"></button>
+      <button type="button" id="f-in" data-f="in" aria-pressed="false" data-t="fIn"></button>
+    </div>
+    <div class="cards" id="cards"></div>
+    <p class="empty" id="empty" data-t="empty"></p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="tbl-h">
+  <div class="wrap">
+    <h2 id="tbl-h" data-t="tblH"></h2>
+    <div class="scroll">
+      <table class="stack" id="tbl"><thead><tr id="thr"></tr></thead><tbody></tbody></table>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="pick-h">
+  <div class="wrap">
+    <h2 id="pick-h" data-t="pickH"></h2>
+    <p data-t="pickP"></p>
+    <div class="picks" id="picks"></div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="chk-h">
+  <div class="wrap">
+    <h2 id="chk-h" data-t="chkH"></h2>
+    <ol class="check" id="check"></ol>
+  </div>
+</section>
+
+<section class="band alt" aria-labelledby="also-h">
+  <div class="wrap">
+    <h2 id="also-h" data-t="alsoH"></h2>
+    <p data-t="alsoP"></p>
+  </div>
+</section>
+
+<footer class="band" aria-labelledby="src-h">
+  <div class="wrap">
+    <h2 id="src-h" data-t="srcH"></h2>
+    <ul class="src" id="src"></ul>
+    <p class="note" data-t="note"></p>
+  </div>
+</footer>
+
+<script>
+{
+const T={
+en:{h1:"Helping Afghan girls learn: nine options, sorted by where your money ends up",
+lede:"Each organisation is placed by the question you care about most: does the money stay outside Afghanistan, or does it have to reach people inside? Below that you'll find volunteer options, reported results, and what each one can't do. Researched November 2026.",
+f1:"<b>~2.4 million</b>girls shut out of secondary school after five years of Taliban rule (UN, Aug 2026)",
+f2:"<b>Grade 6</b>is the cap. Girls can't attend school past it, and women can't attend university",
+f3:"<b>Sept 2025</b>nationwide internet blackout cut online classes. It's back, but throttling and blocked platforms continue",
+mapH:"Where the money goes",mapP:"The bar shows my rough read of how exposed each model is to Taliban interference or diversion. It's a judgement from public information, not an audit.",
+orgH:"The organisations in detail",orgP:"Filter by what you want to do. Figures are what each organisation or the press reported, with dates where known.",
+fAll:"All nine",fVol:"I can volunteer",fOut:"Money stays outside",fIn:"Classrooms inside Afghanistan",empty:"No organisation matches that filter.",
+tblH:"Side by side",th:["Organisation","Model","Volunteer?","Headline result","Based in"],yes:"Yes",no:"Donate only",
+pickH:"Which one fits you",pickP:"These depend on what you want your help to do. None is a wrong choice.",
+chkH:"How to check any Afghan education NGO yourself",alsoH:"Also worth a look",
+alsoP:"<b>Pax Populi Academy of Applied Ethics</b> is an online school for Afghan girls that recruits volunteer subject teachers, including biology for grades 11 and 12. <b>Code to Inspire</b> teaches Afghan girls coding and app development and reports over 550 students. <b>Kiron THRIVE Afghanistan</b> offers English, digital and job-skills training online. I found less recent, independently checkable information on these, so check their latest reports first.",
+srcH:"Sources",note:"The risk bars and \"which one fits\" suggestions are my own analysis of public information, not financial advice or an audit. Organisations change quickly in this context, so check current figures on each organisation's site before giving.",
+how:"How it works",money:"Where your money goes",res:"Reported results",help:"How you can help",keep:"Keep in mind:",visit:"Visit",vol:"Volunteer",don:"Donate",exp:["","Low","Medium","Higher"],expS:"exposure",
+Z:{out:["Money stays outside Afghanistan","Teaching happens online or abroad. Funds pay platforms, scholarships, or a campus in another country."],covert:["Reaches teachers inside, covertly","Underground schools run by local women. Money has to reach them, and methods are kept quiet for safety."],open:["Runs openly inside the country","Learning centres and broadcasts working in the open, which means coexisting with the de facto authorities."]},
+picks:[["You speak English and can give about 4 hours a week","Victory Afghanistan recruits online English instructors in 16-week semesters (the next one starts January 2027). Paper Airplanes has a longer track record and a guided curriculum, but check that it's running Afghan cohorts."],
+["You have a master's degree","University of the People recruits volunteer instructors, and thousands of Afghan women study there under scholarship. Expect about 15 hours a week per course."],
+["You want zero Taliban exposure","Fund a University of the People Afghan women's scholarship or SOLA. The teaching happens online or in Rwanda, so the money never enters Afghanistan."],
+["You want money to reach girls inside the country","LEARN Afghan runs underground schools with local women teachers. AIL has 30 years of history and runs community learning centres. Both mean accepting that some details are kept hidden for safety."],
+["You want someone else to vet partners","Malala Fund's Afghanistan Initiative pools donations into grants to Afghan-led education groups."],
+["You're giving from Taiwan","Most of these are US, UK or Canadian charities. Donations probably won't be tax-deductible in Taiwan, but card donations through their sites or GlobalGiving work internationally."]],
+check:[["Find the legal entity.","Look for a US 501(c)(3) EIN, a UK charity number or a Canadian registration, then look it up on Candid, Charity Navigator, the UK Charity Commission or Charity Intelligence Canada."],
+["Ask where teaching happens.","Online or outside the country means near-zero diversion risk. Inside the country means money has to cross the border, so ask, in general terms, how teachers get paid."],
+["Expect some secrecy, not total secrecy.","Underground schools won't publish locations or names. They should still publish yearly financials and student numbers."],
+["Know the legal backstop.","US Treasury general licences explicitly allow NGOs to pay Afghan teachers directly. UNICEF built payment routes through private banks and mobile networks that avoid Taliban ministries."],
+["Compare numbers over time.","Reach figures vary by source and date. LEARN's numbers range from about 4,000 to 10,000 girls depending on who you ask. Ask for the current count."],
+["Plan for blackouts.","Purely online programmes went dark during the 2025 shutdown. Groups with offline, radio, TV or in-person options are more resilient."]]},
+zh:{h1:"幫助阿富汗女孩受教育：九個選擇，依「錢最後流向哪裡」排序",
+lede:"每個組織都依你最在意的問題來分類：錢是留在阿富汗境外，還是必須送進境內？下方另有志工機會、公開成果，以及各組織的限制。資料整理於 2026 年 11 月。",
+f1:"<b>約 240 萬</b>塔利班執政五年後，被拒於中學門外的女孩人數（聯合國，2026 年 8 月）",
+f2:"<b>六年級</b>是上限。女孩不能繼續上學，女性也不能上大學",
+f3:"<b>2025 年 9 月</b>全國斷網，線上課程中斷。網路雖已恢復，但降速與平台封鎖仍在持續",
+mapH:"錢流向哪裡",mapP:"紅條是我根據公開資訊，粗略估計各模式受塔利班干預或挪用的風險程度，並非正式稽核。",
+orgH:"各組織詳細介紹",orgP:"可依你想做的事篩選。數字來自各組織或媒體的公開報導，並盡量標註日期。",
+fAll:"全部九個",fVol:"我想當志工",fOut:"錢留在境外",fIn:"在阿富汗境內設教室",empty:"沒有符合條件的組織。",
+tblH:"並列比較",th:["組織","模式","可當志工？","主要成果","所在地"],yes:"可以",no:"僅能捐款",
+pickH:"哪個適合你",pickP:"取決於你希望自己的幫助發揮什麼作用，沒有錯誤的選擇。",
+chkH:"如何自行查核阿富汗教育類 NGO",alsoH:"其他值得關注的組織",
+alsoP:"<b>Pax Populi Academy of Applied Ethics</b> 是專為阿富汗女孩開設的線上學校，招募各科志工教師，包括 11、12 年級的生物課。<b>Code to Inspire</b> 教阿富汗女孩寫程式與開發 App，自述已培育超過 550 名學生。<b>Kiron THRIVE Afghanistan</b> 提供線上英語、數位與就業技能培訓。這幾個組織能獨立查證的近期資訊較少，捐款前請先看它們的最新報告。",
+srcH:"資料來源",note:"風險紅條與「哪個適合你」的建議，是我根據公開資訊所做的分析，並非財務建議或稽核。當地情勢變化很快，捐款前請到各組織網站確認最新數字。",
+how:"運作方式",money:"你的錢用在哪裡",res:"公開成果",help:"你可以怎麼幫忙",keep:"注意：",visit:"前往",vol:"志工",don:"捐款",exp:["","低","中","較高"],expS:"風險",
+Z:{out:["錢留在阿富汗境外","教學在線上或海外進行。款項用於平台、獎學金，或設在他國的校園。"],covert:["秘密送到境內教師手上","由當地女性經營的地下學校。錢必須送到她們手上，為了安全，具體方式不公開。"],open:["在境內公開運作","學習中心與廣播節目公開運作，這代表必須與實際掌權的當局共處。"]},
+picks:[["你會英文，每週大約能撥出 4 小時","Victory Afghanistan 招募線上英語志工老師，每學期 16 週（下一期 2027 年 1 月開始）。Paper Airplanes 經驗較久、有現成教材，但請先確認是否有阿富汗學生班。"],
+["你有碩士學位","University of the People 招募志工講師，數千名阿富汗女性靠獎學金在那裡就讀。每門課每週約需 15 小時。"],
+["你希望完全不碰到塔利班","贊助 University of the People 的阿富汗女性獎學金，或捐給 SOLA。教學在線上或盧安達進行，錢完全不會進入阿富汗。"],
+["你希望錢真正送到境內女孩身邊","LEARN Afghan 由當地女老師經營地下學校。AIL 有 30 年歷史，經營社區學習中心。兩者都需要接受部分細節為了安全而保密。"],
+["你希望由別人幫忙篩選合作夥伴","Malala Fund 的阿富汗計畫會把捐款匯集起來，撥給阿富汗人主導的教育團體。"],
+["你從台灣捐款","這些大多是美國、英國或加拿大的慈善機構，在台灣捐款應該無法抵稅。但透過它們的官網或 GlobalGiving，用信用卡就能從國外捐款。"]],
+check:[["查明法律身分。","找美國 501(c)(3) 的 EIN、英國慈善登記號或加拿大登記資料，再到 Candid、Charity Navigator、英國慈善委員會或加拿大 Charity Intelligence 查詢。"],
+["問清楚在哪裡教學。","線上或境外教學，挪用風險幾乎為零。若在境內，錢就得跨境送入，可以大致詢問老師的薪水怎麼發。"],
+["接受部分保密，但不是全部保密。","地下學校不會公開地點或姓名，但仍應公布年度財報與學生人數。"],
+["了解法律保障。","美國財政部的一般許可明確允許 NGO 直接支付阿富汗教師薪資。聯合國兒童基金會（UNICEF）也建立了透過民營銀行與行動網路付款、繞過塔利班部會的管道。"],
+["比對不同時間的數字。","受益人數會因來源與時間而不同。LEARN 的數字依來源不同，從約 4,000 到 10,000 名女孩都有，請直接詢問目前人數。"],
+["考慮斷網的可能。","純線上計畫在 2025 年斷網期間全面停擺。有離線、廣播、電視或實體課程的團體比較能撐過去。"]]}};
+
+const O=[
+{id:"learn",n:"LEARN Afghan",z:"covert",risk:3,vol:false,url:"https://www.learnafghan.org/",
+en:{kind:"Underground community schools and digital learning, run inside Afghanistan",base:"US (Phoenix, AZ), 501(c)(3)",head:"25 schools, 5,170 students, 24 provinces (own site, 2026)",
+what:"Founded in 2018 by Pashtana Durrani as a digital school network. Now runs underground schools for grades 7 to 12 in Dari and Pashto, with midwifery and mental-health training as next steps after grade 12, plus health and emergency aid.",
+money:"Donations pay local women teachers, keep classrooms open and keep students connected. It says it publishes where donations go every year. It doesn't say publicly how cash reaches teachers inside, which is normal for covert work.",
+res:["Site: 25 community-based schools, 5,170 students learning, 24 provinces reached","May 2026 talk: 25 underground schools for more than 4,000 girls","Students kept learning through it during the 2025 internet shutdown, per Bush Institute interviews"],
+help:"Donate (learnafghan.org or GlobalGiving). No volunteer programme is listed.",
+warn:"Reported reach varies a lot by source (about 4,000 to \"over 10,000\"). It runs real classrooms inside the country, so it has the highest impact and the most exposure."},
+zh:{kind:"在阿富汗境內經營地下社區學校與數位學習",base:"美國（亞利桑那州鳳凰城），501(c)(3)",head:"25 所學校、5,170 名學生、24 個省（官網，2026）",
+what:"2018 年由 Pashtana Durrani 創立，最初是數位學校網絡。現在以達利語與普什圖語經營 7 至 12 年級的地下學校，12 年級後還有助產與心理健康培訓，另提供醫療與緊急援助。",
+money:"捐款用來支付當地女老師薪水、維持教室運作，以及讓學生保持連線。它表示每年都會公布捐款去向。至於現金如何送到境內老師手上，並未公開說明，這在秘密運作中屬正常。",
+res:["官網：25 所社區學校、5,170 名學生在學、觸及 24 個省","2026 年 5 月演講：25 所地下學校，服務超過 4,000 名女孩","據布希研究所訪談，2025 年斷網期間學生仍透過它持續學習"],
+help:"捐款（learnafghan.org 或 GlobalGiving）。沒有公開的志工計畫。",
+warn:"受益人數依來源差異很大（約 4,000 到「超過 10,000」）。它在境內經營實體教室，影響最直接，風險也最高。"}},
+{id:"ail",n:"Afghan Institute of Learning (AIL)",z:"open",risk:2,vol:false,url:"https://www.globalgiving.org/donate/372/afghan-institute-of-learning/",
+en:{kind:"Community learning centres, teacher training and radio/TV lessons inside Afghanistan",base:"US (Dearborn, MI), via Creating Hope International",head:"474,000+ students taught since 1995; 545 in literacy classes, Jan 2025",
+what:"Founded in 1995 by Sakena Yacoobi, who ran secret schools for girls under the first Taliban regime. Its learning centres teach literacy, maths, computers and English. In 2025 it added TV and radio lessons (Meraj Academy) for homes without reliable internet.",
+money:"Donors fund teacher salaries, materials and facilities. The centres are staffed mainly by local women educators. GlobalGiving has vetted it since 2013 and lists it as Top Ranked, with $2.63M raised there.",
+res:["474,056 students taught and 29,000+ teachers trained (cumulative, MIT Solve profile)","545 students in literacy classes at learning centres (Jan 2025 report)","Says it has reached 100,000+ Afghan girls through its programmes"],
+help:"Donate by project on GlobalGiving (learning centres, radio/TV, teacher training). No volunteer route found.",
+warn:"Recent reports are upbeat but give few hard numbers. It works openly inside the country, so it can't avoid dealing with the authorities."},
+zh:{kind:"在阿富汗境內經營社區學習中心、師資培訓與廣播／電視課程",base:"美國（密西根州迪爾伯恩），透過 Creating Hope International",head:"1995 年至今教過 47.4 萬名以上學生；2025 年 1 月識字班 545 人",
+what:"1995 年由 Sakena Yacoobi 創立，她曾在塔利班第一次執政時經營女孩秘密學校。學習中心教授識字、數學、電腦與英語。2025 年新增電視與廣播課程（Meraj Academy），服務網路不穩定的家庭。",
+money:"捐款用於教師薪資、教材與場地。學習中心主要由當地女性教育工作者負責。GlobalGiving 自 2013 年起審核它，並列為 Top Ranked，在該平台累計募得 263 萬美元。",
+res:["累計教過 474,056 名學生、培訓逾 29,000 名教師（MIT Solve 資料）","學習中心識字班 545 名學生（2025 年 1 月報告）","自述透過各項計畫觸及超過 10 萬名阿富汗女孩"],
+help:"在 GlobalGiving 依專案捐款（學習中心、廣播／電視、師資培訓）。沒有找到志工管道。",
+warn:"近期報告語氣正面，但具體數字不多。它在境內公開運作，無法避免與當局打交道。"}},
+{id:"sola",n:"SOLA (School of Leadership, Afghanistan)",z:"out",risk:1,vol:false,url:"https://www.sola-afghanistan.org/solax",
+en:{kind:"Boarding school in Rwanda plus SOLAx, free lessons over WhatsApp",base:"Rwanda campus; US nonprofit",head:"SOLAx: 41,000 students, mostly in Afghanistan (Sept 2026)",
+what:"Afghanistan's first girls' boarding school. It moved to Rwanda in 2021 and opened a permanent campus in September 2026. SOLAx teaches the Afghan grades 6 to 12 curriculum in English, Dari and Pashto through a WhatsApp chatbot, and only needs a smartphone.",
+money:"Pays for the campus in Rwanda and for SOLAx content. Neither has a cash flow into Afghanistan. Girls inside the country learn on their own phones.",
+res:["122 girls enrolled at the Rwanda campus","SOLAx launched in 2024 and now has 41,000 students, mostly in Afghanistan, plus users in 76 other countries","More than 99% of applicants to the boarding school are still turned away"],
+help:"Donate (sola-afghanistan.org). No general volunteer programme found.",
+warn:"The campus reaches few girls at a high cost each. SOLAx reaches many, but it's self-paced and needs internet."},
+zh:{kind:"盧安達寄宿學校，加上透過 WhatsApp 免費上課的 SOLAx",base:"盧安達校園；美國非營利組織",head:"SOLAx：41,000 名學生，多數在阿富汗（2026 年 9 月）",
+what:"阿富汗第一所女子寄宿學校。2021 年遷往盧安達，2026 年 9 月啟用永久校園。SOLAx 透過 WhatsApp 聊天機器人，以英語、達利語與普什圖語教授阿富汗 6 至 12 年級課程，只需要一支智慧型手機。",
+money:"用於盧安達校園與 SOLAx 課程內容，兩者都沒有資金流入阿富汗。境內女孩用自己的手機學習。",
+res:["盧安達校園有 122 名女孩就讀","SOLAx 2024 年上線，現有 41,000 名學生，多數在阿富汗，另有 76 個國家的使用者","寄宿學校仍有超過 99% 的申請者無法錄取"],
+help:"捐款（sola-afghanistan.org）。沒有找到一般志工計畫。",
+warn:"校園能服務的女孩少、每人成本高。SOLAx 觸及人數多，但屬自學性質，且需要網路。"}},
+{id:"aea",n:"Afghanistan Education Action (Herat Online School)",z:"out",risk:1,vol:true,url:"https://childrenontheedge.org/how-we-help/education/online-education-for-girls-from-afghanistan",
+en:{kind:"Free live online classes taught by volunteer teachers worldwide",base:"UK; supported by the charity Children on the Edge",head:"820 students in daily lessons, ~70% women and girls",
+what:"Started in 2021 by Angela Ghayour, a former Herat teacher now living in the UK, using social media and Telegram. Volunteer teachers worldwide teach 84 subjects. About a quarter of students join from Iran or refugee camps.",
+money:"Teachers are volunteers. Donations go through Children on the Edge, a UK charity, to run the programme and strengthen the organisation.",
+res:["820 students in daily lessons, 70% women and girls; about 400 volunteer teachers; 84 subjects","Earlier peaks reported at 3,000+ students"],
+help:"Volunteer to teach (most classes are in Persian/Dari; it also has English classes). Donate through Children on the Edge.",
+warn:"Fully online, so it's exposed to internet blackouts. Volunteering is most useful if you speak Dari or Persian."},
+zh:{kind:"由全球志工老師授課的免費線上直播課程",base:"英國；由慈善機構 Children on the Edge 支持",head:"每天 820 名學生上課，約七成是女性與女孩",
+what:"2021 年由前赫拉特教師 Angela Ghayour（現居英國）透過社群媒體與 Telegram 創立。全球志工老師開設 84 個科目。約四分之一學生從伊朗或難民營上課。",
+money:"老師都是志工。捐款透過英國慈善機構 Children on the Edge，用於營運課程與強化組織。",
+res:["每天 820 名學生上課，七成是女性與女孩；約 400 名志工老師；84 個科目","過去高峰期曾有 3,000 名以上學生"],
+help:"擔任志工老師（多數課程以波斯語／達利語授課，也有英語課）。透過 Children on the Edge 捐款。",
+warn:"完全線上，斷網時會受影響。會說達利語或波斯語的志工最能派上用場。"}},
+{id:"uop",n:"University of the People",z:"out",risk:1,vol:true,url:"https://www.uopeople.edu/volunteer/",
+en:{kind:"Tuition-free accredited online university, with scholarships for Afghan women",base:"US (Pasadena, CA)",head:"~4,800 Afghan women studying; 35,000+ applied",
+what:"A US-accredited online university that is free to attend. Since August 2021 it has offered full scholarships to Afghan women, who can use an alias in class for safety.",
+money:"Scholarships cover the university's own fees, so money stays inside a US institution. Donors fund more scholarships.",
+res:["Nearly 4,800 Afghan women currently studying; more than 35,000 have applied","About 11,000 volunteers support the university overall"],
+help:"Volunteer as an instructor (usually needs a relevant master's; about 15 hours a week per course) or in mentoring and course roles. Donate to the Afghan Women's Scholarship Fund.",
+warn:"Students need a high-school diploma, so it can't help girls who were cut off before grade 12."},
+zh:{kind:"免學費、經認證的線上大學，提供阿富汗女性獎學金",base:"美國（加州帕沙第納）",head:"約 4,800 名阿富汗女性在學；逾 35,000 人申請",
+what:"經美國認證、免學費的線上大學。自 2021 年 8 月起提供阿富汗女性全額獎學金，學生上課時可用化名以策安全。",
+money:"獎學金支付大學本身的費用，錢留在美國機構內。捐款用來增加獎學金名額。",
+res:["近 4,800 名阿富汗女性在學；超過 35,000 人申請","全校約有 11,000 名志工"],
+help:"擔任志工講師（通常需相關碩士學位；每門課每週約 15 小時），或擔任導師、協助課程。捐款給阿富汗女性獎學金基金。",
+warn:"學生需要高中學歷，所以無法幫助 12 年級前就被迫中斷學業的女孩。"}},
+{id:"pa",n:"Paper Airplanes",z:"out",risk:1,vol:true,url:"https://www.paper-airplanes.org/",
+en:{kind:"One-to-one online English tutoring and Women in Tech courses",base:"US nonprofit",head:"5,476+ learners from 46+ nationalities",
+what:"Matches volunteer tutors with conflict-affected learners for 18-week semesters by video call. Tutors follow a guided curriculum after about two hours of training. Women in Tech teaches Python, analytics and web development.",
+money:"Online only, run by volunteers. Donations cover staff, platforms and training.",
+res:["5,476+ students; English Program 4,151 learners by 2025; Women in Tech 918 women since 2017","About 1,192 tutors active in 2025"],
+help:"Volunteer as an English tutor (remote, anywhere) or as a Women in Tech mentor. Donate.",
+warn:"Its current site doesn't list Afghan-specific cohorts, so ask before signing up if Afghan learners are your goal."},
+zh:{kind:"一對一線上英語家教與女性科技課程",base:"美國非營利組織",head:"5,476 名以上學員，來自 46 個以上國籍",
+what:"以視訊配對志工家教與受衝突影響的學員，每學期 18 週。志工接受約兩小時培訓後，依現成教材授課。Women in Tech 課程教授 Python、數據分析與網頁開發。",
+money:"純線上、由志工運作。捐款用於人事、平台與培訓。",
+res:["5,476 名以上學生；英語計畫至 2025 年累計 4,151 名學員；Women in Tech 自 2017 年起服務 918 名女性","2025 年約有 1,192 名家教"],
+help:"擔任英語志工家教（遠端，任何地方皆可）或 Women in Tech 導師。也可以捐款。",
+warn:"目前官網沒有列出阿富汗專屬班級。若你的目標是幫助阿富汗學員，報名前請先詢問。"}},
+{id:"va",n:"Victory Afghanistan",z:"out",risk:1,vol:true,url:"https://www.idealist.org/en/volunteer-opportunity/f1f3ffe688b54fa68c8eac0774f15e02-volunteer-online-english-instructors-16-weeks-4-hours-a-week-january-to-may-2027-victory-afghanistan-elgin",
+en:{kind:"Volunteer-taught online English and IELTS classes for Afghan learners",base:"US registered (founded 2023)",head:"Semester 8 starts January 2027",
+what:"A small educational nonprofit founded in 2023 by four Afghan women. It recruits online English instructors and IELTS tutors to help students go after scholarships.",
+money:"Online and volunteer-taught, so very little money is involved and there's no in-country cash flow.",
+res:["Running its 8th semester; 16 weeks at about 4 hours a week","Its listings say no teaching experience is needed"],
+help:"Volunteer as an English or IELTS instructor (registration form on its Idealist listing).",
+warn:"New and small, with no independent rating or published outcomes found. It's a good, low-stakes way to volunteer."},
+zh:{kind:"由志工授課，為阿富汗學員開設的線上英語與雅思課程",base:"美國註冊（2023 年成立）",head:"第 8 學期於 2027 年 1 月開課",
+what:"2023 年由四位阿富汗女性創立的小型教育非營利組織，招募線上英語老師與雅思家教，協助學生申請獎學金。",
+money:"線上且由志工授課，涉及金額很少，也沒有資金流入阿富汗境內。",
+res:["正在進行第 8 學期；每期 16 週，每週約 4 小時","招募說明表示不需要教學經驗"],
+help:"擔任英語或雅思志工老師（報名表在其 Idealist 招募頁）。",
+warn:"組織新、規模小，查不到獨立評級或公開成果。作為入門志工機會，門檻低、壓力小。"}},
+{id:"mf",n:"Malala Fund (Afghanistan Initiative)",z:"out",risk:1,vol:false,url:"https://malala.org/countries/afghanistan",
+en:{kind:"Grantmaker funding Afghan-led alternative and digital learning",base:"US/UK",head:"$3.26M in Afghan grants (Aug 2025)",
+what:"Doesn't run schools. It funds Afghan-led groups, such as Education Bridge for Afghanistan, which gives 10,000 girls secondary education through online classes, and backs advocacy to recognise gender apartheid in law.",
+money:"Your donation goes to a large, audited grantmaker, which vets partners. It funds Afghanistan work among other countries.",
+res:["$3.26M to 10 Afghan partners in 2025; $1.5M+ to 13 organisations in 2024","Nearly $6M to Afghan education activists in total"],
+help:"Donate (you can't earmark a gift to a specific partner). No volunteering.",
+warn:"A general gift is spread across countries. Choose an Afghanistan-specific option if one is offered."},
+zh:{kind:"資助阿富汗人主導之替代與數位教育的捐助機構",base:"美國／英國",head:"阿富汗專案撥款 326 萬美元（2025 年 8 月）",
+what:"本身不辦學，而是資助阿富汗人主導的團體，例如透過線上課程為一萬名女孩提供中學教育的 Education Bridge for Afghanistan，也支持推動將「性別隔離」入法的倡議。",
+money:"捐款交給經稽核的大型捐助機構，由它審核合作夥伴。資助範圍包括阿富汗及其他國家。",
+res:["2025 年撥款 326 萬美元給 10 個阿富汗夥伴；2024 年撥款逾 150 萬美元給 13 個組織","累計撥給阿富汗教育倡議者近 600 萬美元"],
+help:"捐款（無法指定給特定夥伴）。沒有志工機會。",
+warn:"一般捐款會分配到多個國家。若有阿富汗專屬選項，請選擇該項。"}},
+{id:"rtl",n:"Right to Learn Afghanistan (formerly CW4WAfghan)",z:"out",risk:1,vol:true,url:"https://www.canadahelps.org/en/charities/cw4wafghan/",
+en:{kind:"Free virtual courses and teacher training for Afghan women and girls",base:"Canada, registered charity",head:"15,000+ Afghan women applied to its ASU English course",
+what:"Has worked on Afghan education since 1998. Runs the Darakht-e Danesh virtual library and classroom. With Arizona State University it offers online English courses, facilitated by its staff and volunteers.",
+money:"A Canadian charity running mostly online programmes. Charity Intelligence Canada says 84 cents of each dollar reaches programmes.",
+res:["Charity Intelligence: 2 stars, B+ results reporting, 16% overhead, rated low on demonstrated impact per dollar","More than 15,000 women applied to the ASU program"],
+help:"Volunteer (course facilitation, Canadian chapters). Donate through CanadaHelps.",
+warn:"Its independent rating flags limited measurable impact per dollar."},
+zh:{kind:"為阿富汗女性與女孩提供免費線上課程與師資培訓",base:"加拿大註冊慈善機構",head:"逾 15,000 名阿富汗女性申請其與 ASU 合辦的英語課",
+what:"自 1998 年起投入阿富汗教育，經營 Darakht-e Danesh 線上圖書館與教室。與亞利桑那州立大學合作開設線上英語課，由員工與志工協助授課。",
+money:"以線上計畫為主的加拿大慈善機構。加拿大 Charity Intelligence 表示每一元捐款有 84 分用於計畫本身。",
+res:["Charity Intelligence 評級：2 星、成果報告 B+、行政費用 16%，「每元可證明影響力」評為低","超過 15,000 名女性申請 ASU 課程"],
+help:"擔任志工（協助課程、加拿大分會）。透過 CanadaHelps 捐款。",
+warn:"獨立評級指出，每一元捐款可量化的影響力有限。"}}
+];
+const S=[
+["UN / AP: 2.4M Afghan girls shut out of secondary school (Aug 2026)","https://pbs.org/newshour/world/2-4-million-afghan-girls-shut-out-of-secondary-school-during-5-years-of-taliban-rule-un-says"],
+["Human Rights Watch: internet shutdowns imperil rights (Oct 2025)","https://www.hrw.org/news/2025/10/01/afghanistan-internet-shutdowns-imperil-rights"],
+["IPS: throttling and platform blocks persist after restoration","https://www.ipsnews.net/?p=192625"],
+["US Treasury OFAC FAQ 960: NGOs may pay Afghan teachers directly","https://ofac.treasury.gov/faqs/960"],
+["UPI: UNICEF pays teachers via private banks and mobile networks","https://www.upi.com/Top_News/World-News/2021/11/22/afghanistan-teachers-salaries-UNICEF-funding/6381637590795/"],
+["LEARN Afghan official site","https://www.learnafghan.org/"],
+["International Gender Champions: Pashtana Durrani talk (May 2026)","https://genderchampions.com/news/educating-against-odds-pashtana-durrani-on-girls-education-and-resistance-in-afghanistan"],
+["Truthdig: LEARN reach claims","https://www.truthdig.com/articles/covert-classrooms-and-invisible-incomes-how-afghan-women-are-resisting/"],
+["Bush Institute: LEARN students on the internet ban","https://www.bushcenter.org/publications/afghan-students-react-to-the-talibans-recent-internet-ban"],
+["MIT Solve: AIL profile","https://solve.mit.edu/solutions/31522"],
+["GlobalGiving: AIL organisation page","https://www.globalgiving.org/donate/372/afghan-institute-of-learning/"],
+["GlobalGiving: AIL learning centres reports (2026)","https://cl.globalgiving.org/projects/learning-centers-afghan-women/reports/"],
+["GlobalGiving: AIL literacy/TV report (Jan 2025)","https://www.globalgiving.org/projects/books-for-afghan-women-and-children/reports/?pageNo=1"],
+["AP: SOLA opens permanent Rwanda school (Sept 2026)","https://abcnews.com/US/wireStory/after-fleeing-afghanistan-continue-educating-girls-sola-opens-136134332"],
+["AP (via Action News Jax): SOLAx 41,000 students","https://www.actionnewsjax.com/news/business/after-fleeing/224JGJFER42QRICJ4VVPWC4BDY/"],
+["SOLA: about SOLAx","https://www.sola-afghanistan.org/solax"],
+["Children on the Edge: Herat Online School / AEA","https://childrenontheedge.org/how-we-help/education/online-education-for-girls-from-afghanistan"],
+["Afghan Witness: Herat Online School profile","https://www.info-res.org/afghan-witness/reports/afghanistans-teenage-girls-and-the-online-teacher-determined-to-help-them/"],
+["UoPeople newsletter: Afghan women enrolment","https://uopeople.edu/newsletters/record-breaking-academic-year.html"],
+["UoPeople: volunteer page","https://www.uopeople.edu/volunteer/"],
+["Paper Airplanes official site","https://www.paper-airplanes.org/"],
+["Idealist: Paper Airplanes online English tutor","https://www.idealist.org/en/volunteer-opportunity/1809fccf874540dcb5492a40ba893016-online-english-tutor-paper-airplanes-inc-princeton"],
+["Idealist: Victory Afghanistan instructors (Jan to May 2027)","https://www.idealist.org/en/volunteer-opportunity/f1f3ffe688b54fa68c8eac0774f15e02-volunteer-online-english-instructors-16-weeks-4-hours-a-week-january-to-may-2027-victory-afghanistan-elgin"],
+["Malala Fund: $3M in Afghan grants","https://malala.org/news-and-voices/3-million-in-grants-to-defend-afghan-girls-rights"],
+["Malala Fund: a decade in review","https://malala.org/newsroom/malala-fund-a-decade-in-review"],
+["ASU + CW4WAfghan English courses","https://news.asu.edu/20240304-local-national-and-global-affairs-asu-partners-canadian-group-improve-education-women"],
+["Charity Intelligence Canada: CW4WAfghan rating","https://charityintelligence.ca/ar/charity-details/377-canadian-women-for-women-in-afghanistan"],
+["Idealist: Pax Populi biology teacher","https://www.idealist.org/en/volunteer-opportunity/859c06b97855412783fc263973cbaa20-biology-teacher-applied-ethics-inc-marblehead"],
+["MIT Solve: Code to Inspire","https://solve.mit.edu/solutions/84357"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+let filt="all";
+
+const render=()=>{
+  const L=document.documentElement.dataset.lang,t=T[L];
+  document.documentElement.lang=L==="zh"?"zh-Hant":"en";
+  document.title=L==="zh"?"阿富汗女孩教育選擇":"Afghan Girls Education Options";
+  document.querySelectorAll("[data-t]").forEach(el=>{el.innerHTML=t[el.dataset.t]});
+  const meter=r=>'<div class="meter">'+[1,2,3].map(i=>'<i class="'+(i<=r?"on":"")+'"></i>').join("")+"<span>&nbsp;"+t.exp[r]+(L==="zh"?"":" ")+t.expS+"</span></div>";
+  $("zones").innerHTML=Object.keys(t.Z).map(k=>'<div class="zone z-'+k+'"><h3>'+t.Z[k][0]+'</h3><p class="zq">'+t.Z[k][1]+"</p>"+O.filter(o=>o.z===k).map(o=>'<a class="chip" href="#c-'+o.id+'"><strong>'+esc(o.n)+"</strong><span>"+esc(o[L].head)+"</span>"+meter(o.risk)+'<div class="tags">'+(o.vol?'<span class="tag v">'+t.vol+"</span>":"")+'<span class="tag">'+t.don+"</span></div></a>").join("")+"</div>").join("");
+  $("cards").innerHTML=O.map(o=>{const d=o[L];return '<article class="card" id="c-'+o.id+'" data-z="'+o.z+'" data-v="'+o.vol+'"><div><h3>'+esc(o.n)+'</h3><p class="kind">'+esc(d.kind)+'</p><div class="tags">'+(o.vol?'<span class="tag v">'+t.vol+"</span>":"")+'<span class="tag">'+t.don+'</span><span class="tag '+(o.z==="out"?"":"r")+'">'+t.Z[o.z][0]+"</span></div></div><dl><dt>"+t.how+"</dt><dd>"+esc(d.what)+"</dd><dt>"+t.money+"</dt><dd>"+esc(d.money)+"</dd><dt>"+t.res+"</dt><dd><ul>"+d.res.map(r=>"<li>"+esc(r)+"</li>").join("")+"</ul></dd><dt>"+t.help+"</dt><dd>"+esc(d.help)+'</dd></dl><p class="warn"><b>'+t.keep+"</b> "+esc(d.warn)+'</p><a class="go" href="'+esc(o.url)+'">'+t.visit+" "+esc(o.n.split(" (")[0])+" ↗</a></article>"}).join("");
+  $("thr").innerHTML=t.th.map(h=>"<th>"+h+"</th>").join("");
+  document.querySelector("#tbl tbody").innerHTML=O.map(o=>{const c=["<b>"+esc(o.n)+"</b>",t.Z[o.z][0],o.vol?t.yes:t.no,esc(o[L].head),esc(o[L].base)];return "<tr>"+c.map((v,i)=>'<td data-l="'+esc(t.th[i])+'">'+v+"</td>").join("")+"</tr>"}).join("");
+  $("picks").innerHTML=t.picks.map(p=>'<div class="pick"><b>'+p[0]+"</b>"+p[1]+"</div>").join("");
+  $("check").innerHTML=t.check.map(c=>"<li><b>"+c[0]+"</b> "+c[1]+"</li>").join("");
+  $("src").innerHTML=S.map(s=>'<li><a href="'+esc(s[1])+'">'+esc(s[0])+"</a></li>").join("");
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+  apply(filt);
+};
+const btns=[...document.querySelectorAll(".filters button")];
+const apply=f=>{filt=f;let n=0;document.querySelectorAll(".card").forEach(c=>{const ok=f==="all"||(f==="vol"&&c.dataset.v==="true")||(f==="out"&&c.dataset.z==="out")||(f==="in"&&c.dataset.z!=="out");c.hidden=!ok;if(ok)n++});$("empty").style.display=n?"none":"block";btns.forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===f))};
+btns.forEach(b=>b.addEventListener("click",()=>apply(b.dataset.f)));
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{document.documentElement.dataset.lang=b.dataset.l;try{localStorage.setItem("lang",b.dataset.l)}catch(e){}render()}));
+let saved=null;try{saved=localStorage.getItem("lang")}catch(e){}
+if(saved==="zh"||saved==="en")document.documentElement.dataset.lang=saved;
+render();
+}
+</script>
+</body>
+</html>
